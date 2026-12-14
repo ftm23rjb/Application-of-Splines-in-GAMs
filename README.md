@@ -1,6 +1,5 @@
 # Application-of-Splines-in-GAMs
 Application of Splines in Generalized Additive Models
-
 Authors: Ahad Malekzadeh, Fatemeh Rajabi Naraki
 Affiliation: Department of Computer Science and Statistics, K. N. Toosi University of Technology, Tehran, Iran.
 
@@ -26,5 +25,8 @@ The implementation and comparisons are based on the simulation presented in Perp
 
 Conclusion
 This article presents different smoothing functions based on spline models and discusses topics related to the selection of basis functions. It also implements commonly used spline-based techniques in GAMs using R software.
-1. Eilers, P. H. C., & Marx, B. D. (1996). Flexible smoothing with B-splines and penalties. Statistical Science, 12. Perperoglou, A., et al. (2019). A review of spline function procedures in R. BMC Medical Research Methodology.
+
+References
+1. Eilers, P. H. C., & Marx, B. D. (1996). Flexible smoothing with B-splines and penalties. Statistical Science, 11(2), 89–121.
+2. Perperoglou, A., et al. (2019). A review of spline function procedures in R. BMC Medical Research Methodology.
 3. Yee, T. W. (2015). Vector Generalized Linear and Additive Models with an Implementation in R. Springer.
